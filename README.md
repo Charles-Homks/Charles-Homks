@@ -8,7 +8,7 @@ You can click the Preview link to take a look at your changes.
 <h1 align="center">Hey there <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" height="28"> I’m Charles Homsuk</h1>
 
 <p align="center">
-  <em>Growth &amp; Workflow Strategist · GPT-Powered Automation Builder · Lifelong Learner</em>
+  <em>Growth &amp; AI Adoption Strategist · GPT-Powered Automation Builder · Lifelong Learner</em>
 </p>
 
 ---

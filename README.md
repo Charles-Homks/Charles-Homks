@@ -62,7 +62,7 @@ You can click the Preview link to take a look at your changes.
 
 ## 🤝 Let’s Connect
 <p>
-  <a href="https://charleshomsuk.vzy.io" target="_blank">
+  <a href="https://charleshomsuk.xyz" target="_blank">
     <img src="https://img.shields.io/badge/Website-000000?style=for-the-badge&logo=About.me&logoColor=white"/>
   </a>
   <a href="mailto:charles01homks@gmail.com" target="_blank">

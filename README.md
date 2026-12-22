@@ -8,47 +8,47 @@ You can click the Preview link to take a look at your changes.
 <h1 align="center">Hey there <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" height="28"> I’m Charles Homsuk</h1>
 
 <p align="center">
-  <em>Growth &amp; AI Adoption Strategist · GPT-Powered Automation Builder · Lifelong Learner</em>
+  <em>Growth &amp; AI Adoption Strategist · Founder, Silver Lining in AI · Abuja, Nigeria</em>
 </p>
 
 ---
 
 ## 🚀 About Me
-- 🔭 I’m building **GPT-powered automations** that reclaim hours &amp; unlock revenue for startups  
-- 🌱 Currently launching **Silver Lining in AI** → a prompt kit + starter-workflow sprint  
-- 🛠 Tech I love: `GPT-4` | `Python` | `Zapier/Make` | `Airtable` | `Next.js`  
-- 📚 Side quests: world-building fiction & human-centred AI ethics  
-- 🎯 **2024-25 goal:** 10× founders freed from busywork → $120 K ARR starter offer  
-- 🧩 Fun fact: I can lose hours designing fictional city-states in Notion
+- 🔭 I help businesses use **AI and automation** to manage enquiries, records and follow-up.
+- 🌱 I founded **[Silver Lining in AI](https://charleshomsuk.xyz/services/)**. In a four-week AI Workflow Sprint, I work with a team to improve one task and measure the difference.
+- 🛠 I’m developing AI applications and workflow tools for business and research.
+- 📚 I studied Computer Science at the Federal University of Technology, Minna, and I’m studying Business Administration at Nexford University.
+- 🎯 I’m available for **projects, fractional roles and longer-term partnerships**.
+- 🧩 I studied architecture before founding Homksite, a construction company, in 2019. Today I guide strategy at Homksite and SN Media Creative while their teams run daily operations.
 
 ---
 
 ## 🌟 Highlight Projects
 | Project | What it does | Status |
 |---------|--------------|--------|
-| **Inbox Triage Bot** | 70 % faster email triage via GPT + Zapier | `✅ Live` |
-| **Trend-Scanner** | Pulls & ranks market chatter with OpenAI embeddings | `🚧 Building` |
-| **Starter Workflow Kit** | 30 plug-n-play automations for SaaS ops | `⚡ Beta` |
+| **[AI study assistant](https://charleshomsuk.xyz/experience/#study-assistant)** | Answers questions using course materials, cites its sources and generates practice questions. I built it with Python, FastAPI, React, FAISS and the OpenAI API. | Academic prototype |
+| **[Site administration at Homksite](https://charleshomsuk.xyz/experience/#homksite)** | I used ChatGPT and Claude to help prepare expenditure logs, materials registers and milestone reports. I kept seven monthly logbooks with over 2,000 entries. | Used on site |
+| **[Marketing systems at Wiseman Solutions](https://charleshomsuk.xyz/experience/#wiseman-solutions)** | I built a landing page and set up CRM workflows, email automation and technical SEO. | Completed contract |
 
-> 👉 *Full write-ups live on my portfolio:* **https://charleshomsuk.vzy.io/portfolio**
+> 👉 *[Read about my experience](https://charleshomsuk.xyz/experience/) or [see what I’m working on](https://charleshomsuk.xyz/projects/).*
 
 ---
 
 ## 🛠 Tech Stack &amp; Tools
 <p>
-  <img src="https://skillicons.dev/icons?i=python,js,react,nextjs,postgresql,linux,git,github,figma&perline=9" />
-  <img src="https://img.shields.io/badge/GPT-4-100000?style=for-the-badge&logo=openai&logoColor=white" />
-  <img src="https://img.shields.io/badge/Zapier-%20Make-FF4F00?style=for-the-badge&logo=zapier&logoColor=white" />
+  <img src="https://skillicons.dev/icons?i=python,fastapi,react,astro,git,github&amp;perline=6" alt="Python, FastAPI, React, Astro, Git and GitHub" />
+  <img src="https://img.shields.io/badge/OpenAI_API-100000?style=for-the-badge" alt="OpenAI API" />
+  <img src="https://img.shields.io/badge/Claude-AD492B?style=for-the-badge" alt="Claude" />
 </p>
 
 ---
 
 ## ✍️ Latest Blog Posts
 <!-- BLOG-POST-LIST:START -->
-<!-- No posts yet — coming soon! -->
+<!-- Blog posts appear here. -->
 <!-- BLOG-POST-LIST:END -->
 
-> *Auto-generated list powered by GitHub Actions once first post is published.*
+> *No posts listed yet.*
 
 ---
 
@@ -63,16 +63,16 @@ You can click the Preview link to take a look at your changes.
 ## 🤝 Let’s Connect
 <p>
   <a href="https://charleshomsuk.xyz" target="_blank">
-    <img src="https://img.shields.io/badge/Website-000000?style=for-the-badge&logo=About.me&logoColor=white"/>
+    <img src="https://img.shields.io/badge/Website-000000?style=for-the-badge&logo=About.me&logoColor=white" alt="Website" />
   </a>
-  <a href="mailto:charles01homks@gmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+  <a href="mailto:hello@charleshomsuk.xyz" target="_blank">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge" alt="Email" />
   </a>
   <a href="https://www.linkedin.com/in/charleshomsuk" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="https://wa.me/2347061601140" target="_blank">
-    <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/>
+  <a href="https://charleshomsuk.xyz/book/" target="_blank">
+    <img src="https://img.shields.io/badge/Book_a_workflow_call-1C594B?style=for-the-badge" alt="Book a workflow call" />
   </a>
 </p>
 
